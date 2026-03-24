@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <input type="button" value="show child" id="show">
+    <input type="button" value="stop child" id="stop">
+<script>
+    var shwBtn = document.querySelector("#show")
+    var stpBtn = document.querySelector("#stop")
+   var timerId ;
+   let smallwd
+    shwBtn.addEventListener("click",()=>{
+         smallwd = window.open("BomChild.html","","width=250,height=250")
+        smallwd.focus()
+       timerId =  setInterval(() => {
+        smallwd.moveBy(50,50)
+        }, 1000);
+
+    })
+    stpBtn.addEventListener("click",()=>{
+        clearInterval(timerId)
+        smallwd.focus();
+
+    })
+</script>
+</body>
+</html>

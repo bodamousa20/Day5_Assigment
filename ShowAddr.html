@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function showAddress(dateObj){
+            //15 abc st., xyz city registered in 15/10/2024”.
+            var date = new Date()
+            console.log(dateee)
+            var FullAddress = `${dateObj.BuidingNum}${dateObj.street} street , ${dateObj.city} registered in ${date.getDate()} / ${date.getMonth()+1} / ${date.getFullYear()} ` 
+            
+            return FullAddress
+        }
+        var address = {
+            street :"cairo",
+            BuidingNum :"15",
+            city :"xyz"
+        }
+        console.log(showAddress(address))
+    </script>
+</body>
+</html>
